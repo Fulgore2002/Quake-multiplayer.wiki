@@ -1,1 +1,3 @@
-When designing the map, one of my goals was to choose textures that helped reinforce the theme of hell and increase player immersion. I selected textures that matched the atmosphere I wanted to create so that the world would feel believable and consistent as the player explored it.
+When designing the map, one of my goals was to choose textures that helped reinforce the theme of hell and increase player immersion. I selected textures that matched the atmosphere I wanted to create so that the world would feel believable and consistent as the player explored it. I wanted the player to feel like they were in some kind of hell.
+
+https://www.quaddicted.com/files/wads/metal.zip_metal.wad.jpg
